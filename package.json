@@ -1,0 +1,45 @@
+{
+  "name": "companion",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev --turbopack",
+    "build": "next build --turbopack",
+    "start": "next start",
+    "lint": "eslint"
+  },
+  "dependencies": {
+    "@aws-sdk/client-s3": "^3.887.0",
+    "@base-org/account": "^2.4.0",
+    "@base-org/account-ui": "^1.0.1",
+    "@elevenlabs/elevenlabs-js": "^2.15.0",
+    "@google/genai": "^1.19.0",
+    "@google/generative-ai": "^0.24.1",
+    "@privy-io/react-auth": "^3.0.1",
+    "@react-three/drei": "^10.7.6",
+    "@react-three/fiber": "^9.3.0",
+    "@types/jsonwebtoken": "^9.0.10",
+    "aws-sdk": "^2.1692.0",
+    "ethers": "^6.15.0",
+    "jsonwebtoken": "^9.0.2",
+    "lucide-react": "^0.542.0",
+    "mysql2": "^3.15.3",
+    "next": "15.5.2",
+    "react": "19.1.0",
+    "react-dom": "19.1.0",
+    "three": "^0.180.0",
+    "viem": "^2.38.3",
+    "wagmi": "^2.18.2"
+  },
+  "devDependencies": {
+    "@eslint/eslintrc": "^3",
+    "@tailwindcss/postcss": "^4",
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "^9",
+    "eslint-config-next": "15.5.2",
+    "tailwindcss": "^4",
+    "typescript": "^5"
+  }
+}
